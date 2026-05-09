@@ -1,0 +1,18 @@
+VISUAL DEBUG REPORT
+==================================================
+
+ALIGNMENT PREVIEWS
+  Count: 144
+
+JITTER OVERLAYS
+  Count: 144
+
+PALETTE PREVIEWS
+  Count: 144
+
+SILHOUETTE PREVIEWS
+  Count: 144
+
+OUTLINE PREVIEWS
+  Count: 144
+

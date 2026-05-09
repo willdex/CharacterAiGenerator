@@ -1,0 +1,46 @@
+{
+    "character": "npc_blacksmith",
+    "style": "dark_medieval",
+    "description": "Blacksmith NPC with hammer and apron",
+    "palette": {
+        "primary": [139, 90, 43, 255],
+        "secondary": [101, 67, 33, 255],
+        "skin": [185, 140, 100, 255],
+        "outline": [26, 26, 26, 255],
+        "metal": [160, 160, 160, 255]
+    },
+    "animations": {
+        "idle_front": {
+            "frames": 4,
+            "fps": 6,
+            "loop": true
+        },
+        "idle_left": {
+            "frames": 4,
+            "fps": 6,
+            "loop": true
+        },
+        "walk_right": {
+            "frames": 6,
+            "fps": 8,
+            "loop": true
+        },
+        "walk_left": {
+            "frames": 6,
+            "fps": 8,
+            "loop": true
+        },
+        "work": {
+            "frames": 4,
+            "fps": 8,
+            "loop": false
+        }
+    },
+    "parts": {
+        "head": "npc_blacksmith_head",
+        "body": "npc_blacksmith_body",
+        "legs": "npc_blacksmith_legs"
+    },
+    "frame_width": 64,
+    "frame_height": 64
+}

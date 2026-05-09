@@ -1,0 +1,18 @@
+{
+  "sprite_name": "head_head",
+  "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 512,
+    "height": 512
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "pixels_per_unit": 512,
+  "filter_mode": "point",
+  "compression": "none",
+  "sprite_type": "Single",
+  "generate_physics": false
+}

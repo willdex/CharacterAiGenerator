@@ -1,0 +1,20 @@
+{
+  "part": "lower_arm_left",
+  "pivot": [
+    256,
+    256
+  ],
+  "attach_to": "upper_arm_left",
+  "layer": 11,
+  "bone_name": null,
+  "ik_enabled": false,
+  "flip_horizontal": false,
+  "color_tint": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "variant_group": null,
+  "required": false
+}

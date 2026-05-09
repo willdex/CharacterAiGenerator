@@ -1,0 +1,28 @@
+{
+    "character": "npc_merchant",
+    "style": "fantasy",
+    "description": "Merchant NPC with colorful robes and coin purse",
+    "palette": {
+        "primary": [138, 43, 226, 255],
+        "secondary": [75, 0, 130, 255],
+        "skin": [255, 218, 185, 255],
+        "outline": [25, 25, 112, 255],
+        "robe": [106, 90, 205, 255],
+        "gold": [255, 215, 0, 255]
+    },
+    "animations": {
+        "idle_front": {"frames": 4, "fps": 6, "loop": true},
+        "idle_left": {"frames": 4, "fps": 6, "loop": true},
+        "walk_right": {"frames": 6, "fps": 8, "loop": true},
+        "walk_left": {"frames": 6, "fps": 8, "loop": true},
+        "walk_front": {"frames": 6, "fps": 8, "loop": true},
+        "walk_back": {"frames": 6, "fps": 8, "loop": true}
+    },
+    "parts": {
+        "head": "npc_merchant_head",
+        "body": "npc_merchant_body",
+        "legs": "npc_merchant_legs"
+    },
+    "frame_width": 64,
+    "frame_height": 64
+}

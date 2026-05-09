@@ -1,0 +1,156 @@
+{
+    "name": "MODULAR CHARACTER TEMPLATE",
+    "description": "Template for creating high-quality modular characters for Unity 2D Animation",
+    "version": "1.0",
+    "resolution": 512,
+    "parts": {
+        "torso": {
+            "required": true,
+            "layer": 7,
+            "description": "Main body/torso part"
+        },
+        "head": {
+            "required": true,
+            "layer": 15,
+            "description": "Head without hair/beard"
+        },
+        "hair": {
+            "required": false,
+            "layer": 16,
+            "variant_group": "hair",
+            "description": "Hair variants (short, long, etc)"
+        },
+        "beard": {
+            "required": false,
+            "layer": 17,
+            "variant_group": "beard",
+            "description": "Facial hair variants"
+        },
+        "upper_arm_left": {
+            "required": true,
+            "layer": 9,
+            "bone": "upper_arm_left"
+        },
+        "upper_arm_right": {
+            "required": true,
+            "layer": 10,
+            "bone": "upper_arm_right"
+        },
+        "lower_arm_left": {
+            "required": true,
+            "layer": 11,
+            "bone": "lower_arm_left"
+        },
+        "lower_arm_right": {
+            "required": true,
+            "layer": 12,
+            "bone": "lower_arm_right"
+        },
+        "hand_left": {
+            "required": false,
+            "layer": 13
+        },
+        "hand_right": {
+            "required": false,
+            "layer": 14
+        },
+        "thigh_left": {
+            "required": true,
+            "layer": 5,
+            "bone": "thigh_left"
+        },
+        "thigh_right": {
+            "required": true,
+            "layer": 6,
+            "bone": "thigh_right"
+        },
+        "leg_left": {
+            "required": true,
+            "layer": 3,
+            "bone": "leg_left"
+        },
+        "leg_right": {
+            "required": true,
+            "layer": 4,
+            "bone": "leg_right"
+        },
+        "foot_left": {
+            "required": false,
+            "layer": 2
+        },
+        "foot_right": {
+            "required": false,
+            "layer": 2
+        },
+        "belt": {
+            "required": false,
+            "layer": 8
+        },
+        "boots": {
+            "required": false,
+            "layer": 2
+        },
+        "cloaks": {
+            "required": false,
+            "layer": 1
+        },
+        "accessories": {
+            "required": false,
+            "layer": 18
+        }
+    },
+    "palettes": {
+        "default": {
+            "skin": [255, 220, 177, 255],
+            "hair": [90, 60, 40, 255],
+            "torso": [70, 70, 90, 255],
+            "legs": [50, 50, 60, 255],
+            "boots": [60, 40, 30, 255],
+            "cloak": [100, 50, 50, 255],
+            "belt": [80, 60, 40, 255]
+        }
+    },
+    "variants": {
+        "hair": ["short", "long", "ponytail", "bald"],
+        "beard": ["none", "short", "long", "goatee"],
+        "outfit": ["armor", "cloth", "leather"],
+        "cloak": ["none", "short", "long"],
+        "boots": ["armored", "leather", "cloth"]
+    },
+    "bone_hierarchy": [
+        {"name": "root", "parent": null},
+        {"name": "torso", "parent": "root"},
+        {"name": "head", "parent": "torso"},
+        {"name": "upper_arm_left", "parent": "torso"},
+        {"name": "upper_arm_right", "parent": "torso"},
+        {"name": "lower_arm_left", "parent": "upper_arm_left"},
+        {"name": "lower_arm_right", "parent": "upper_arm_right"},
+        {"name": "hand_left", "parent": "lower_arm_left"},
+        {"name": "hand_right", "parent": "lower_arm_right"},
+        {"name": "thigh_left", "parent": "torso"},
+        {"name": "thigh_right", "parent": "torso"},
+        {"name": "leg_left", "parent": "thigh_left"},
+        {"name": "leg_right", "parent": "thigh_right"},
+        {"name": "foot_left", "parent": "leg_left"},
+        {"name": "foot_right", "parent": "leg_right"}
+    ],
+    "ik_chains": [
+        {"name": "arm_left", "bones": ["upper_arm_left", "lower_arm_left"], "target": "hand_left"},
+        {"name": "arm_right", "bones": ["upper_arm_right", "lower_arm_right"], "target": "hand_right"},
+        {"name": "leg_left", "bones": ["thigh_left", "leg_left"], "target": "foot_left"},
+        {"name": "leg_right", "bones": ["thigh_right", "leg_right"], "target": "foot_right"}
+    ],
+    "export_settings": {
+        "pixels_per_unit": 512,
+        "filter_mode": "point",
+        "compression": "none",
+        "sprite_type": "Single"
+    },
+    "style_guide": {
+        "outline_color": [26, 26, 26, 255],
+        "outline_thickness": 2,
+        "shading": "painted",
+        "lighting": "top_down",
+        "target_fps": 60
+    }
+}

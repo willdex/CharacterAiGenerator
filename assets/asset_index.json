@@ -1,0 +1,1124 @@
+{
+  "version": 1,
+  "last_updated": "2026-05-08T02:32:14.245427",
+  "assets": {
+    "parts_npc_blacksmith_npc_blacksmith_head": {
+      "id": "parts_npc_blacksmith_npc_blacksmith_head",
+      "path": "parts\\npc_blacksmith\\npc_blacksmith_head.png",
+      "filename": "npc_blacksmith_head.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "head",
+      "direction": null,
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 18,
+          "y_max": 38,
+          "x_min": 20,
+          "x_max": 44
+        },
+        "solid_pixels": 409,
+        "bbox_width": 25,
+        "bbox_height": 21,
+        "fill_ratio": 0.099853515625
+      }
+    },
+    "parts_npc_blacksmith_npc_blacksmith_legs": {
+      "id": "parts_npc_blacksmith_npc_blacksmith_legs",
+      "path": "parts\\npc_blacksmith\\npc_blacksmith_legs.png",
+      "filename": "npc_blacksmith_legs.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "legs",
+      "direction": null,
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 30,
+          "y_max": 50,
+          "x_min": 24,
+          "x_max": 40
+        },
+        "solid_pixels": 294,
+        "bbox_width": 17,
+        "bbox_height": 21,
+        "fill_ratio": 0.07177734375
+      }
+    },
+    "parts_npc_blacksmith_npc_blacksmith_torso": {
+      "id": "parts_npc_blacksmith_npc_blacksmith_torso",
+      "path": "parts\\npc_blacksmith\\npc_blacksmith_torso.png",
+      "filename": "npc_blacksmith_torso.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "torso",
+      "direction": null,
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 24,
+          "y_max": 48,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 525,
+        "bbox_width": 21,
+        "bbox_height": 25,
+        "fill_ratio": 0.128173828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_00": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_00",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_back_00.png",
+      "filename": "npc_blacksmith_idle_back_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_01": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_01",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_back_01.png",
+      "filename": "npc_blacksmith_idle_back_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_02": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_02",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_back_02.png",
+      "filename": "npc_blacksmith_idle_back_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_03": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_back_03",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_back_03.png",
+      "filename": "npc_blacksmith_idle_back_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_00": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_00",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_front_00.png",
+      "filename": "npc_blacksmith_idle_front_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_01": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_01",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_front_01.png",
+      "filename": "npc_blacksmith_idle_front_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_02": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_02",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_front_02.png",
+      "filename": "npc_blacksmith_idle_front_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_03": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_front_03",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_front_03.png",
+      "filename": "npc_blacksmith_idle_front_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_00": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_00",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_left_00.png",
+      "filename": "npc_blacksmith_idle_left_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_01": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_01",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_left_01.png",
+      "filename": "npc_blacksmith_idle_left_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_02": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_02",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_left_02.png",
+      "filename": "npc_blacksmith_idle_left_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_03": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_left_03",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_left_03.png",
+      "filename": "npc_blacksmith_idle_left_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_00": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_00",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_right_00.png",
+      "filename": "npc_blacksmith_idle_right_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_01": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_01",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_right_01.png",
+      "filename": "npc_blacksmith_idle_right_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_02": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_02",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_right_02.png",
+      "filename": "npc_blacksmith_idle_right_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 705,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.172119140625
+      }
+    },
+    "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_03": {
+      "id": "parts_npc_blacksmith_idle_npc_blacksmith_idle_right_03",
+      "path": "parts\\npc_blacksmith\\idle\\npc_blacksmith_idle_right_03.png",
+      "filename": "npc_blacksmith_idle_right_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "idle",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 9,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_00": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_00",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_00.png",
+      "filename": "npc_blacksmith_walk_back_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_01": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_01",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_01.png",
+      "filename": "npc_blacksmith_walk_back_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_02": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_02",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_02.png",
+      "filename": "npc_blacksmith_walk_back_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 56,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 47,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_03": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_03",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_03.png",
+      "filename": "npc_blacksmith_walk_back_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 699,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.170654296875
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_04": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_04",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_04.png",
+      "filename": "npc_blacksmith_walk_back_04.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_05": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_back_05",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_back_05.png",
+      "filename": "npc_blacksmith_walk_back_05.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "back",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_00": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_00",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_00.png",
+      "filename": "npc_blacksmith_walk_front_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_01": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_01",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_01.png",
+      "filename": "npc_blacksmith_walk_front_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_02": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_02",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_02.png",
+      "filename": "npc_blacksmith_walk_front_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 56,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 47,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_03": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_03",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_03.png",
+      "filename": "npc_blacksmith_walk_front_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 699,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.170654296875
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_04": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_04",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_04.png",
+      "filename": "npc_blacksmith_walk_front_04.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_05": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_front_05",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_front_05.png",
+      "filename": "npc_blacksmith_walk_front_05.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "front",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_00": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_00",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_00.png",
+      "filename": "npc_blacksmith_walk_left_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_01": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_01",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_01.png",
+      "filename": "npc_blacksmith_walk_left_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_02": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_02",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_02.png",
+      "filename": "npc_blacksmith_walk_left_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 56,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 47,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_03": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_03",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_03.png",
+      "filename": "npc_blacksmith_walk_left_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 699,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.170654296875
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_04": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_04",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_04.png",
+      "filename": "npc_blacksmith_walk_left_04.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_05": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_left_05",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_left_05.png",
+      "filename": "npc_blacksmith_walk_left_05.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "left",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_00": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_00",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_00.png",
+      "filename": "npc_blacksmith_walk_right_00.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_01": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_01",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_01.png",
+      "filename": "npc_blacksmith_walk_right_01.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_02": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_02",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_02.png",
+      "filename": "npc_blacksmith_walk_right_02.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 56,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 717,
+        "bbox_width": 21,
+        "bbox_height": 47,
+        "fill_ratio": 0.175048828125
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_03": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_03",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_03.png",
+      "filename": "npc_blacksmith_walk_right_03.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 699,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.170654296875
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_04": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_04",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_04.png",
+      "filename": "npc_blacksmith_walk_right_04.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 54,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 695,
+        "bbox_width": 21,
+        "bbox_height": 45,
+        "fill_ratio": 0.169677734375
+      }
+    },
+    "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_05": {
+      "id": "parts_npc_blacksmith_walk_npc_blacksmith_walk_right_05",
+      "path": "parts\\npc_blacksmith\\walk\\npc_blacksmith_walk_right_05.png",
+      "filename": "npc_blacksmith_walk_right_05.png",
+      "category": "uncategorized",
+      "width": 64,
+      "height": 64,
+      "resolution_matches": true,
+      "has_alpha": true,
+      "animation_type": "walk",
+      "direction": "right",
+      "frame_index": null,
+      "variant": null,
+      "metadata": {
+        "bbox": {
+          "y_min": 10,
+          "y_max": 55,
+          "x_min": 22,
+          "x_max": 42
+        },
+        "solid_pixels": 697,
+        "bbox_width": 21,
+        "bbox_height": 46,
+        "fill_ratio": 0.170166015625
+      }
+    }
+  }
+}

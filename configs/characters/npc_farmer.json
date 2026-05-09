@@ -1,0 +1,28 @@
+{
+    "character": "npc_farmer",
+    "style": "rpg",
+    "description": "Farmer NPC with straw hat and overalls",
+    "palette": {
+        "primary": [139, 90, 43, 255],
+        "secondary": [194, 178, 128, 255],
+        "skin": [255, 228, 196, 255],
+        "outline": [26, 26, 26, 255],
+        "cloth": [0, 100, 0, 255],
+        "hat": [238, 214, 175, 255]
+    },
+    "animations": {
+        "idle_front": {"frames": 4, "fps": 6, "loop": true},
+        "idle_left": {"frames": 4, "fps": 6, "loop": true},
+        "walk_right": {"frames": 6, "fps": 8, "loop": true},
+        "walk_left": {"frames": 6, "fps": 8, "loop": true},
+        "walk_front": {"frames": 6, "fps": 8, "loop": true},
+        "walk_back": {"frames": 6, "fps": 8, "loop": true}
+    },
+    "parts": {
+        "head": "npc_farmer_head",
+        "body": "npc_farmer_body",
+        "legs": "npc_farmer_legs"
+    },
+    "frame_width": 64,
+    "frame_height": 64
+}

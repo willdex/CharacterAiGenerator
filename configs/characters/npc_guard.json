@@ -1,0 +1,29 @@
+{
+    "character": "npc_guard",
+    "style": "dark_medieval",
+    "description": "City guard NPC with helmet and armor",
+    "palette": {
+        "primary": [128, 128, 128, 255],
+        "secondary": [70, 70, 70, 255],
+        "skin": [185, 140, 100, 255],
+        "outline": [26, 26, 26, 255],
+        "armor": [100, 100, 100, 255],
+        "cloak": [139, 0, 0, 255]
+    },
+    "animations": {
+        "idle_front": {"frames": 4, "fps": 6, "loop": true},
+        "idle_left": {"frames": 4, "fps": 6, "loop": true},
+        "walk_right": {"frames": 6, "fps": 8, "loop": true},
+        "walk_left": {"frames": 6, "fps": 8, "loop": true},
+        "walk_front": {"frames": 6, "fps": 8, "loop": true},
+        "walk_back": {"frames": 6, "fps": 8, "loop": true},
+        "attack": {"frames": 4, "fps": 10, "loop": false}
+    },
+    "parts": {
+        "head": "npc_guard_head",
+        "body": "npc_guard_body",
+        "legs": "npc_guard_legs"
+    },
+    "frame_width": 64,
+    "frame_height": 64
+}

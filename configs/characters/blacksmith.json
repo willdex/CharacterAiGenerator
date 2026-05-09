@@ -1,0 +1,20 @@
+{
+    "character": "blacksmith",
+    "style": "medieval_dark_fantasy",
+    "description": "Blacksmith NPC for Unity 2D rigging",
+    "resolution": 512,
+    "parts": {
+        "head": {"required": true, "layer": 15},
+        "torso": {"required": true, "layer": 7}
+    },
+    "palettes": {
+        "default": {
+            "skin": [255, 220, 177, 255],
+            "hair": [90, 60, 40, 255],
+            "torso": [70, 70, 90, 255]
+        }
+    },
+    "animations": {
+        "idle": {"frames": 1, "loop": true}
+    }
+}

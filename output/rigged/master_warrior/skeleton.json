@@ -1,0 +1,141 @@
+{
+  "character_id": "master_warrior",
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "position": [
+        256,
+        256
+      ],
+      "length": 0
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "position": [
+        0,
+        0
+      ],
+      "length": 100.0
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "position": [
+        0,
+        0
+      ],
+      "length": 60.0
+    },
+    {
+      "name": "upper_arm_left",
+      "parent": "torso",
+      "position": [
+        0,
+        0
+      ],
+      "length": 50.0
+    },
+    {
+      "name": "upper_arm_right",
+      "parent": "torso",
+      "position": [
+        0,
+        0
+      ],
+      "length": 50.0
+    },
+    {
+      "name": "lower_arm_left",
+      "parent": "upper_arm_left",
+      "position": [
+        0,
+        0
+      ],
+      "length": 45.0
+    },
+    {
+      "name": "lower_arm_right",
+      "parent": "upper_arm_right",
+      "position": [
+        0,
+        0
+      ],
+      "length": 45.0
+    },
+    {
+      "name": "hand_left",
+      "parent": "lower_arm_left",
+      "position": [
+        0,
+        0
+      ],
+      "length": 20.0
+    },
+    {
+      "name": "hand_right",
+      "parent": "lower_arm_right",
+      "position": [
+        0,
+        0
+      ],
+      "length": 20.0
+    },
+    {
+      "name": "thigh_left",
+      "parent": "torso",
+      "position": [
+        0,
+        0
+      ],
+      "length": 70.0
+    },
+    {
+      "name": "thigh_right",
+      "parent": "torso",
+      "position": [
+        0,
+        0
+      ],
+      "length": 70.0
+    },
+    {
+      "name": "leg_left",
+      "parent": "thigh_left",
+      "position": [
+        0,
+        0
+      ],
+      "length": 65.0
+    },
+    {
+      "name": "leg_right",
+      "parent": "thigh_right",
+      "position": [
+        0,
+        0
+      ],
+      "length": 65.0
+    },
+    {
+      "name": "foot_left",
+      "parent": "leg_left",
+      "position": [
+        0,
+        0
+      ],
+      "length": 25.0
+    },
+    {
+      "name": "foot_right",
+      "parent": "leg_right",
+      "position": [
+        0,
+        0
+      ],
+      "length": 25.0
+    }
+  ],
+  "root_bone": "root"
+}

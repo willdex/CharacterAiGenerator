@@ -1,0 +1,20 @@
+{
+  "part": "hair",
+  "pivot": [
+    256,
+    256
+  ],
+  "attach_to": "head",
+  "layer": 16,
+  "bone_name": null,
+  "ik_enabled": false,
+  "flip_horizontal": false,
+  "color_tint": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "variant_group": null,
+  "required": false
+}

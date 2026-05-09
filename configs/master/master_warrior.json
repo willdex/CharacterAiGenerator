@@ -1,0 +1,75 @@
+{
+    "character": "master_warrior",
+    "style": "medieval_dark_fantasy",
+    "description": "High-quality modular warrior character for Unity 2D rigging",
+    "resolution": 512,
+    "parts": {
+        "head": {"required": true, "layer": 15},
+        "hair": {"required": false, "layer": 16, "variant_group": "hair"},
+        "beard": {"required": false, "layer": 17, "variant_group": "beard"},
+        "torso": {"required": true, "layer": 7},
+        "belt": {"required": false, "layer": 8},
+        "upper_arm_left": {"required": true, "layer": 9, "bone": "upper_arm_left"},
+        "upper_arm_right": {"required": true, "layer": 10, "bone": "upper_arm_right"},
+        "lower_arm_left": {"required": true, "layer": 11, "bone": "lower_arm_left"},
+        "lower_arm_right": {"required": true, "layer": 12, "bone": "lower_arm_right"},
+        "hand_left": {"required": false, "layer": 13},
+        "hand_right": {"required": false, "layer": 14},
+        "thigh_left": {"required": true, "layer": 5, "bone": "thigh_left"},
+        "thigh_right": {"required": true, "layer": 6, "bone": "thigh_right"},
+        "leg_left": {"required": true, "layer": 3, "bone": "leg_left"},
+        "leg_right": {"required": true, "layer": 4, "bone": "leg_right"},
+        "foot_left": {"required": false, "layer": 2},
+        "foot_right": {"required": false, "layer": 2},
+        "boots": {"required": false, "layer": 2},
+        "cloaks": {"required": false, "layer": 1},
+        "accessories": {"required": false, "layer": 18}
+    },
+    "palettes": {
+        "default": {
+            "skin": [255, 220, 177, 255],
+            "hair": [90, 60, 40, 255],
+            "torso": [70, 70, 90, 255],
+            "legs": [50, 50, 60, 255],
+            "boots": [60, 40, 30, 255],
+            "cloak": [100, 50, 50, 255],
+            "belt": [80, 60, 40, 255]
+        },
+        "armored": {
+            "skin": [255, 220, 177, 255],
+            "hair": [90, 60, 40, 255],
+            "torso": [100, 100, 110, 255],
+            "legs": [80, 80, 90, 255],
+            "boots": [60, 60, 70, 255],
+            "cloak": [50, 50, 60, 255],
+            "belt": [120, 100, 80, 255]
+        },
+        "dark": {
+            "skin": [200, 180, 160, 255],
+            "hair": [20, 15, 10, 255],
+            "torso": [40, 35, 45, 255],
+            "legs": [30, 30, 35, 255],
+            "boots": [25, 20, 20, 255],
+            "cloak": [60, 20, 20, 255],
+            "belt": [50, 40, 30, 255]
+        }
+    },
+    "variants": {
+        "hair": ["short", "long", "ponytail", "bald"],
+        "beard": ["none", "short", "long", "goatee"],
+        "outfit": ["armor", "cloth", "leather"],
+        "cloak": ["none", "short", "long"]
+    },
+    "animations": {
+        "idle": {"frames": 1, "loop": true},
+        "walk": {"frames": 1, "loop": true},
+        "run": {"frames": 1, "loop": true},
+        "attack": {"frames": 1, "loop": false}
+    },
+    "export_settings": {
+        "pixels_per_unit": 512,
+        "filter_mode": "point",
+        "compression": "none",
+        "sprite_type": "Single"
+    }
+}

@@ -1,0 +1,16 @@
+{
+  "sprite_name": "walk_back_front_04_normalized",
+  "rect": {
+    "x": 0,
+    "y": 0,
+    "width": 64,
+    "height": 64
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "pixels_per_unit": 64,
+  "filter_mode": "point",
+  "compression": "none"
+}

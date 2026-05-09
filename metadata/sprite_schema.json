@@ -1,0 +1,46 @@
+{
+  "id": "",
+  "name": "",
+  "type": "sprite",
+  "category": "head|torso|legs|hair|boots|outfit|weapon",
+  "style": "dark_medieval|fantasy|rpg|platformer",
+  "resolution": 64,
+  "animation": "idle|walk|run|attack|jump",
+  "direction": "front|back|left|right",
+  "palette": "earthy|bright|dark|gothic|custom",
+  "outline": {
+    "color": "#1a1a1a",
+    "thickness": 1,
+    "style": "soft|hard|pixel"
+  },
+  "colors": {
+    "primary": [],
+    "secondary": [],
+    "skin": [],
+    "hair": [],
+    "outline": []
+  },
+  "dimensions": {
+    "width": 64,
+    "height": 64,
+    "baseline_offset": 0,
+    "anchor_x": 32,
+    "anchor_y": 56
+  },
+  "compatibility": {
+    "outfits": [],
+    "heads": [],
+    "boots": []
+  },
+  "frames": 1,
+  "created_date": "",
+  "modified_date": "",
+  "source": "",
+  "tags": [],
+  "validation": {
+    "consistent": false,
+    "outline_valid": false,
+    "palette_valid": false,
+    "silhouette_valid": false
+  }
+}

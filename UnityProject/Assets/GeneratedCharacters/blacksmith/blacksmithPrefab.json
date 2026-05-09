@@ -1,0 +1,145 @@
+{
+  "character_id": "blacksmith",
+  "prefab_version": "1.0",
+  "sprite_renderers": [
+    {
+      "part_name": "head",
+      "sprite_name": "head_head",
+      "sorting_layer": "Default",
+      "order_in_layer": 15
+    },
+    {
+      "part_name": "reference",
+      "sprite_name": "reference_blacksmith_master",
+      "sorting_layer": "Default",
+      "order_in_layer": 10
+    }
+  ],
+  "bones": [
+    {
+      "name": "root",
+      "parent": null,
+      "position": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "torso",
+      "parent": "root",
+      "position": [
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "position": [
+        0.5,
+        0.7
+      ]
+    },
+    {
+      "name": "upper_arm_left",
+      "parent": "torso",
+      "position": [
+        0.35,
+        0.5
+      ]
+    },
+    {
+      "name": "upper_arm_right",
+      "parent": "torso",
+      "position": [
+        0.65,
+        0.5
+      ]
+    },
+    {
+      "name": "lower_arm_left",
+      "parent": "upper_arm_left",
+      "position": [
+        0.25,
+        0.45
+      ]
+    },
+    {
+      "name": "lower_arm_right",
+      "parent": "upper_arm_right",
+      "position": [
+        0.75,
+        0.45
+      ]
+    },
+    {
+      "name": "hand_left",
+      "parent": "lower_arm_left",
+      "position": [
+        0.2,
+        0.35
+      ]
+    },
+    {
+      "name": "hand_right",
+      "parent": "lower_arm_right",
+      "position": [
+        0.8,
+        0.35
+      ]
+    },
+    {
+      "name": "thigh_left",
+      "parent": "torso",
+      "position": [
+        0.45,
+        0.25
+      ]
+    },
+    {
+      "name": "thigh_right",
+      "parent": "torso",
+      "position": [
+        0.55,
+        0.25
+      ]
+    },
+    {
+      "name": "leg_left",
+      "parent": "thigh_left",
+      "position": [
+        0.42,
+        0.12
+      ]
+    },
+    {
+      "name": "leg_right",
+      "parent": "thigh_right",
+      "position": [
+        0.58,
+        0.12
+      ]
+    },
+    {
+      "name": "foot_left",
+      "parent": "leg_left",
+      "position": [
+        0.42,
+        0.02
+      ]
+    },
+    {
+      "name": "foot_right",
+      "parent": "leg_right",
+      "position": [
+        0.58,
+        0.02
+      ]
+    }
+  ],
+  "settings": {
+    "pixels_per_unit": 512,
+    "filter_mode": "point",
+    "compression": "none"
+  }
+}
